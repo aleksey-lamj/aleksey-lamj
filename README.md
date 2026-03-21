@@ -4,7 +4,7 @@ Frontend / Fullstack Developer
 
 Building Pet-Projects.io — real APIs and curated UI templates for developers.
 
-**Stop using placeholders. Use your data instead..**
+**Stop using placeholders. Use your data instead.**
 
 ## 🚀 Pet-Projects.io
 
