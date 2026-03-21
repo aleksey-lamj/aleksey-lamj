@@ -4,7 +4,7 @@ Frontend / Fullstack Developer
 
 Building Pet-Projects.io — real APIs and curated UI templates for developers.
 
-**Stop building mock backends. Use real APIs instead.**
+**Stop using placeholders. Use your data instead..**
 
 ## 🚀 Pet-Projects.io
 
@@ -16,12 +16,14 @@ Build apps faster with real APIs and ready-to-use UI.
 
 - Free REST & GraphQL APIs
 - Free JSON Storage API (no read limits)
-- Curated Figma UI templates
+- Auto-generated code examples (6 languages)
+- Built-in Playground
 - Pagination, sorting, searching
+- Curated Figma UI templates
 
 👉 https://pet-projects.io
 
-## 🛠 Tech
+## 🛠 Tech Stack
 
 TypeScript · Node.js · Next.js · Prisma · MySQL · Docker
 
