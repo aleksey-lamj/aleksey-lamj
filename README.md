@@ -2,36 +2,30 @@
 
 Frontend / Fullstack Developer
 
-Building practical tools for developers.  
-Focused on clean structure and production-like behavior.
+Building Pet-Projects.io — real APIs and curated UI templates for developers.
 
-## 🐾 Pet Projects Platform
+**Stop building mock backends. Use real APIs instead.**
 
-A platform for developers who want real APIs and clean UI templates to practice with.
+## 🚀 Pet-Projects.io
 
-It provides:
+![Pet Projects](https://pet-projects.io/assets/og/og_base.png)
+
+Build apps faster with real APIs and ready-to-use UI.
+
+### ✨ Features
 
 - Free REST & GraphQL APIs
-- API keys and rate limits
-- Sorting, pagination, and configurable limits
+- Free JSON Storage API (no read limits)
 - Curated Figma UI templates
+- Pagination, sorting, searching
 
-The goal is to provide realistic infrastructure so developers can focus on features instead of backend boilerplate.
+👉 https://pet-projects.io
 
-🔗 https://pet-projects.io
+## 🛠 Tech
 
-## 🧭 Roadmap
-
-- Custom JSON Placeholder API (create your own endpoints and mock responses)
-- WebSocket API with rate limits and custom payload support
-
-## 🛠 Stack
-
-TypeScript · Node.js · Prisma · MySQL · Docker · Next.js
+TypeScript · Node.js · Next.js · Prisma · MySQL · Docker
 
 ## 📫 Contact
-
-For collaboration or project-related questions:
 
 - 📩 lamj@lamj.ru
 - 📩 support@pet-projects.io
